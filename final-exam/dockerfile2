@@ -1,0 +1,9 @@
+# Use the official Nginx base image
+FROM nginx:latest
+# Copy your static website files into the container
+COPY script.sh /usr/share/nginx/html
+# Expose port 80
+EXPOSE 81
+# Run Nginx in the foreground
+CMD ["nginx", "-g", "daemon off;"]
+

@@ -1,0 +1,25 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 17
+Build-Jdk-Spec: 21
+Specification-Title: jsoup API Plugin
+Specification-Version: 1.24
+Implementation-Title: jsoup API Plugin
+Implementation-Version: 1.24.1-112.va_e71e68b_60f9
+Group-Id: org.jenkins-ci.plugins
+Artifact-Id: jsoup
+Short-Name: jsoup
+Long-Name: jsoup API Plugin
+Url: https://github.com/jenkinsci/jsoup-plugin
+Plugin-Version: 1.24.1-112.va_e71e68b_60f9
+Hudson-Version: 2.492.3
+Jenkins-Version: 2.492.3
+Plugin-Developers: 
+Support-Dynamic-Loading: true
+Plugin-License-Name: The MIT license
+Plugin-License-Url: http://www.opensource.org/licenses/mit-license.php
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/jsoup-plugin
+Plugin-ScmTag: ae71e68b60f997c078073897b4922bbd988c6a6f
+Plugin-ScmUrl: https://github.com/jenkinsci/jsoup-plugin
+Implementation-Build: ae71e68b60f997c078073897b4922bbd988c6a6f
+

@@ -1,0 +1,10 @@
+
+FROM httpd:latest
+
+COPY script.sh /etc/httpd/conf/httpd.conf
+
+EXPOSE 81
+# Run Nginx in the foreground
+CMD ["httpd", "-g", "daemon off;"]
+
+

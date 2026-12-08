@@ -1,0 +1,28 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 21
+Build-Jdk-Spec: 21
+Specification-Title: Timestamper
+Specification-Version: 1.31
+Implementation-Title: Timestamper
+Implementation-Version: 1.31
+Group-Id: org.jenkins-ci.plugins
+Artifact-Id: timestamper
+Short-Name: timestamper
+Long-Name: Timestamper
+Url: https://github.com/jenkinsci/timestamper-plugin
+Plugin-Version: 1.31
+Hudson-Version: 2.555.3
+Jenkins-Version: 2.555.3
+Plugin-Dependencies: commons-lang3-api:3.21.0-122.v6a_ea_4fd34049,workfl
+ ow-api:1429.v7a_1b_efb_a_f7c5,workflow-step-api:724.v538c2362b_dfb_,ant
+ isamy-markup-formatter:173.v680e3a_b_69ff3
+Plugin-Developers: 
+Plugin-License-Name: The MIT License (MIT)
+Plugin-License-Url: https://opensource.org/licenses/MIT
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/timestamper-p
+ lugin.git
+Plugin-ScmTag: timestamper-1.31
+Plugin-ScmUrl: https://github.com/jenkinsci/timestamper-plugin
+Implementation-Build: 4ca16f36a14e300b101a752d0f36459694fe3500
+

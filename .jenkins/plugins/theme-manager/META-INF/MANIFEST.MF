@@ -1,0 +1,28 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 21
+Build-Jdk-Spec: 21
+Specification-Title: Theme Manager
+Specification-Version: 0.0
+Implementation-Title: Theme Manager
+Implementation-Version: 369.v7cc1d6d0b_601
+Group-Id: io.jenkins.plugins
+Artifact-Id: theme-manager
+Short-Name: theme-manager
+Long-Name: Theme Manager
+Url: https://github.com/jenkinsci/theme-manager-plugin
+Plugin-Version: 369.v7cc1d6d0b_601
+Hudson-Version: 2.555.3
+Jenkins-Version: 2.555.3
+Plugin-Dependencies: ionicons-api:94.vcc3065403257,jackson3-api:3.2.4-10
+ 3.vf5a_b_3f4ea_cec,configuration-as-code:2147.v8a_8d38668c72;resolution
+ :=optional,variant:70.va_d9f17f859e0
+Plugin-Developers: 
+Plugin-License-Name: MIT License
+Plugin-License-Url: https://opensource.org/licenses/MIT
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/theme-manager
+ -plugin
+Plugin-ScmTag: 7cc1d6d0b6015a3a2469cd3933b68fc22559f429
+Plugin-ScmUrl: https://github.com/jenkinsci/theme-manager-plugin
+Implementation-Build: 7cc1d6d0b6015a3a2469cd3933b68fc22559f429
+

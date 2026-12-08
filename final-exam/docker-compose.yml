@@ -1,0 +1,18 @@
+services:   
+    web1:
+      image: nginx-img
+      container_name: script-nginx2
+      ports: 
+       - "80:81"
+      volumes:
+       - /home/sadmin/final-exam:/usr/share/nginx/html
+
+
+    web2:
+      image: httpd:2.4                                               
+      container_name: script-cont3-apache
+      ports:
+       - "80:81"
+      volumes:
+       - /home/sadmin/final-exam:/usr/local/apache2/htdocs
+

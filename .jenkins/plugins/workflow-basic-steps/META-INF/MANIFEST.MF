@@ -1,0 +1,30 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 21
+Build-Jdk-Spec: 21
+Specification-Title: Pipeline: Basic Steps
+Specification-Version: 0.0
+Implementation-Title: Pipeline: Basic Steps
+Implementation-Version: 1129.v60e3c7e6654d
+Group-Id: org.jenkins-ci.plugins.workflow
+Artifact-Id: workflow-basic-steps
+Short-Name: workflow-basic-steps
+Long-Name: Pipeline: Basic Steps
+Url: https://github.com/jenkinsci/workflow-basic-steps-plugin
+Plugin-Version: 1129.v60e3c7e6654d
+Hudson-Version: 2.568.3
+Jenkins-Version: 2.568.3
+Plugin-Dependencies: commons-lang3-api:3.20.0-109.ve43756e2d2b_4,jakarta
+ -mail-api:2.1.5-1,workflow-api:1413.v2ff1a_5e720fa_,workflow-durable-ta
+ sk-step:1479.v56e587f413a_7,workflow-step-api:724.v538c2362b_dfb_,apach
+ e-httpcomponents-client-4-api:4.5.14-269.vfa_2321039a_83,mailer:534.v1b
+ _36f5864073,structs:362.va_b_695ef4fdf9
+Plugin-Developers: 
+Plugin-License-Name: MIT License
+Plugin-License-Url: https://opensource.org/licenses/MIT
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/workflow-basi
+ c-steps-plugin.git
+Plugin-ScmTag: 60e3c7e6654df31a22a7372be7ba98416eb4df60
+Plugin-ScmUrl: https://github.com/jenkinsci/workflow-basic-steps-plugin
+Implementation-Build: 60e3c7e6654df31a22a7372be7ba98416eb4df60
+

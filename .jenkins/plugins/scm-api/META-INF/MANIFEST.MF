@@ -1,0 +1,30 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 17
+Build-Jdk-Spec: 21
+Specification-Title: SCM API Plugin
+Specification-Version: 0.0
+Implementation-Title: SCM API Plugin
+Implementation-Version: 732.v830c71a_cfed3
+Group-Id: org.jenkins-ci.plugins
+Artifact-Id: scm-api
+Short-Name: scm-api
+Long-Name: SCM API Plugin
+Url: https://github.com/jenkinsci/scm-api-plugin/blob/master/docs/consum
+ er.adoc
+Compatible-Since-Version: 2.0.0
+Plugin-Version: 732.v830c71a_cfed3
+Hudson-Version: 2.504.3
+Jenkins-Version: 2.504.3
+Plugin-Dependencies: asm-api:9.9-185.va_6c6b_3348b_c3,commons-lang3-api:
+ 3.19.0-104.v12125f33a_255,ionicons-api:94.vcc3065403257,structs:353.v26
+ 1ea_40a_80fb_
+Plugin-Developers: 
+Plugin-License-Name: The MIT license
+Plugin-License-Url: https://opensource.org/licenses/MIT
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/scm-api-plugi
+ n.git
+Plugin-ScmTag: 830c71acfed39a7e007cb37a39af66addc0b7c42
+Plugin-ScmUrl: https://github.com/jenkinsci/scm-api-plugin
+Implementation-Build: 830c71acfed39a7e007cb37a39af66addc0b7c42
+

@@ -1,0 +1,33 @@
+Started by user [8mha:////4NlDv79VN/WlX9AqLOf7iqSOKbJZkVJ0asuddFNCJuXsAAAAnB+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzeEgYB/dLi1CL94oyi1NQcQ0sjCwAZwm7cxQAAAA==[0mShreel Chawla
+Running as SYSTEM
+Building in workspace /home/sadmin/.jenkins/workspace/first-jenkins-job
+[first-jenkins-job] $ /bin/sh -xe /tmp/jenkins8140575797557351200.sh
++ echo 'Hello from Jenkins!'
+Hello from Jenkins!
++ echo 'Current user:'
+Current user:
++ whoami
+sadmin
++ echo 'Current hostname:'
+Current hostname:
++ hostname
+siebsrvr48
++ echo 'Current date:'
+Current date:
++ date
+Sat Dec  5 21:07:29 IST 2026
++ echo 'Current directory:'
+Current directory:
++ pwd
+/home/sadmin/.jenkins/workspace/first-jenkins-job
++ echo 'This file was created by Jenkins'
++ echo 'Displaying file content:'
+Displaying file content:
++ cat hello.txt
+This file was created by Jenkins
++ echo 'Listing workspace files:'
+Listing workspace files:
++ ls -l
+total 4
+-rw-rw-r--. 1 sadmin sadmin 33 Dec  5 21:07 hello.txt
+Finished: SUCCESS

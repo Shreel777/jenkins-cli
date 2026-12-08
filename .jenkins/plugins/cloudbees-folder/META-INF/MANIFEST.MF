@@ -1,0 +1,28 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 17
+Build-Jdk-Spec: 21
+Specification-Title: Folders Plugin
+Specification-Version: 0.0
+Implementation-Title: Folders Plugin
+Implementation-Version: 6.1107.v31f8955765c8
+Group-Id: org.jenkins-ci.plugins
+Artifact-Id: cloudbees-folder
+Short-Name: cloudbees-folder
+Long-Name: Folders Plugin
+Url: https://github.com/jenkinsci/cloudbees-folder-plugin/
+Compatible-Since-Version: 5.2
+Plugin-Version: 6.1107.v31f8955765c8
+Hudson-Version: 2.528.1
+Jenkins-Version: 2.528.1
+Plugin-Dependencies: ionicons-api:94.vcc3065403257,credentials:1447.v4cb
+ _b_539b_5321;resolution:=optional
+Plugin-Developers: 
+Plugin-License-Name: MIT
+Plugin-License-Url: https://opensource.org/licenses/MIT
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/cloudbees-fol
+ der-plugin.git
+Plugin-ScmTag: 31f8955765c8a81eff376c39d5b47580313bcd91
+Plugin-ScmUrl: https://github.com/jenkinsci/cloudbees-folder-plugin
+Implementation-Build: 31f8955765c8a81eff376c39d5b47580313bcd91
+

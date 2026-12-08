@@ -1,0 +1,17 @@
+services:
+
+    web:
+      image: nginx
+      container_name: nginx_cont
+      ports: 
+          - "8008:80"
+
+      depends_on: 
+          - redis
+
+
+
+    redis:
+      image: redis
+      container_name: redis-compose 
+          

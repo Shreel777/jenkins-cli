@@ -1,0 +1,29 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 21
+Build-Jdk-Spec: 21
+Specification-Title: Pipeline: Supporting APIs
+Specification-Version: 0.0
+Implementation-Title: Pipeline: Supporting APIs
+Implementation-Version: 1035.v6a_23b_e298a_5d
+Group-Id: org.jenkins-ci.plugins.workflow
+Artifact-Id: workflow-support
+Short-Name: workflow-support
+Long-Name: Pipeline: Supporting APIs
+Url: https://github.com/jenkinsci/workflow-support-plugin
+Compatible-Since-Version: 3.0
+Plugin-Version: 1035.v6a_23b_e298a_5d
+Hudson-Version: 2.568.3
+Jenkins-Version: 2.568.3
+Plugin-Dependencies: caffeine-api:3.2.3-194.v31a_b_f7a_b_5a_81,workflow-
+ api:1413.v2ff1a_5e720fa_,workflow-step-api:724.v538c2362b_dfb_,scm-api:
+ 728.vc30dcf7a_0df5,script-security:1402.1405.vc96e74964250
+Plugin-Developers: 
+Plugin-License-Name: MIT License
+Plugin-License-Url: https://opensource.org/licenses/MIT
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/workflow-supp
+ ort-plugin.git
+Plugin-ScmTag: 6a23be298a5d3ff80eb0bd41524b14ec8899f736
+Plugin-ScmUrl: https://github.com/jenkinsci/workflow-support-plugin
+Implementation-Build: 6a23be298a5d3ff80eb0bd41524b14ec8899f736
+

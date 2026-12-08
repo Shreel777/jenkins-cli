@@ -1,0 +1,29 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 21
+Build-Jdk-Spec: 21
+Specification-Title: Checks API plugin
+Specification-Version: 0.0
+Implementation-Title: Checks API plugin
+Implementation-Version: 441.v54e82638ca_71
+Group-Id: io.jenkins.plugins
+Artifact-Id: checks-api
+Short-Name: checks-api
+Long-Name: Checks API plugin
+Url: https://github.com/jenkinsci/checks-api-plugin
+Plugin-Version: 441.v54e82638ca_71
+Hudson-Version: 2.555.3
+Jenkins-Version: 2.555.3
+Plugin-Dependencies: commons-lang3-api:3.21.0-122.v6a_ea_4fd34049,common
+ s-text-api:1.15.0-218.va_61573470393,plugin-util-api:7.1403.vd380b_c42e
+ 90c,workflow-step-api:724.v538c2362b_dfb_,workflow-support:1015.v785e5a
+ _b_b_8b_22,display-url-api:2.217.va_6b_de84cc74b_
+Plugin-Developers: 
+Plugin-License-Name: MIT License
+Plugin-License-Url: https://opensource.org/licenses/MIT
+Plugin-ScmConnection: scm:git:https://github.com/jenkinsci/checks-api-pl
+ ugin.git
+Plugin-ScmTag: 54e82638ca71e7fd6f8c070b5262af59d8f62887
+Plugin-ScmUrl: https://github.com/jenkinsci/checks-api-plugin
+Implementation-Build: 54e82638ca71e7fd6f8c070b5262af59d8f62887
+
